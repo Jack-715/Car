@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2D Arcade Car Game</title>
+   <title>created by Gana</title>
+  <link rel="stylesheet" href="car.css" />
+</head>
+<body>
+
+  <div class="game-container">
+    <div class="hud">
+      <div id="scoreDisplay">Score: 0</div>
+      <div id="speedDisplay">Speed: 0 km/h</div>
+      <div id="speedDisplay">Created by Gana</div>
+    </div>
+
+    <div id="startScreen" class="ui-overlay">
+      <h1>Car Dodger</h1>
+      <p>Use Left & Right Arrows to steer</p>
+      <button class="btn" id="startBtn">Start Game</button>
+    </div>
+
+    <div id="gameOverScreen" class="ui-overlay hidden">
+      <h1>Game Over</h1>
+      <p id="finalScore">Score: 0</p>
+      <button class="btn" id="restartBtn">Play Again</button>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+  </div>
+
+  <script src="car.js"></script>
+</body>
+</html>
